@@ -1,0 +1,11 @@
+# Licensed/trademarked binaries — not ours to redistribute publicly.
+# Fetch these yourself from https://brand.socios.com/socioscom-brand-guidelines/brand-kit
+plugins/*/skills/*/assets/fonts/**/*.otf
+plugins/*/skills/*/assets/fonts/**/*.ttf
+plugins/*/skills/*/assets/fonts/**/*.woff
+plugins/*/skills/*/assets/fonts/**/*.woff2
+plugins/*/skills/*/assets/logo/**/*.svg
+plugins/*/skills/*/assets/logo/**/*.png
+plugins/*/skills/*/assets/logo/**/*.eps
+plugins/*/skills/*/references/*.pptx
+plugins/*/skills/*/references/*.docx

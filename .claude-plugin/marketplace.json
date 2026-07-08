@@ -1,0 +1,19 @@
+{
+  "name": "brand-kits",
+  "owner": {
+    "name": "max.rabinovitch"
+  },
+  "plugins": [
+    {
+      "name": "socios-branding",
+      "source": "./plugins/socios-branding",
+      "description": "The fixed Socios.com brand system (colors, typography, logo, voice/tone) as a callable skill for design and copy work.",
+      "version": "0.1.0",
+      "author": {
+        "name": "max.rabinovitch"
+      },
+      "keywords": ["branding", "socios", "design", "brand-kit"],
+      "category": "design"
+    }
+  ]
+}
