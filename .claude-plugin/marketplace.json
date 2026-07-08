@@ -14,6 +14,17 @@
       },
       "keywords": ["branding", "socios", "design", "brand-kit"],
       "category": "design"
+    },
+    {
+      "name": "chiliz-branding",
+      "source": "./plugins/chiliz-branding",
+      "description": "The fixed Chiliz brand system (colors, typography, logo, Lutum imagery, voice) as a callable skill for design and copy work.",
+      "version": "0.1.0",
+      "author": {
+        "name": "max.rabinovitch"
+      },
+      "keywords": ["branding", "chiliz", "design", "brand-kit", "web3", "sports"],
+      "category": "design"
     }
   ]
 }
